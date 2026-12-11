@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Dhairya! I am a 2nd-year B.Tech Computer Science student with a strong passion for programming, software engineering, and the world of data. I love figuring out how things work behind the scenes and turning logic into functional software.<br>While I am currently focused on my academic fundamentals, I am a big believer in learning by doing. I recently developed a fully functional chatbot using Python, which was a great hands-on way to explore programming concepts. Currently, I am focused on strengthening my problem-solving skills by mastering Data Structures and Algorithms (DSA) in C+
+Hi, I'm Dhairya! I am a 3rd-year B.Tech Computer Science student with a strong passion for programming, software engineering, and the world of data. I love figuring out how things work behind the scenes and turning logic into functional software.<br>While I am currently focused on my academic fundamentals, I am a big believer in learning by doing. I recently developed a fully functional chatbot using Python, which was a great hands-on way to explore programming concepts. Currently, I am focused on strengthening my problem-solving skills by mastering Data Structures and Algorithms (DSA) in C+
 
 
 ## 🌐 Socials:
